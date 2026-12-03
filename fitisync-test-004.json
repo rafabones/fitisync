@@ -1,0 +1,147 @@
+{
+  "username": "FitiSync",
+  "avatar": "",
+  "shareUrl": "https://img-cdn.zepp.com/20230911/training.png",
+  "title": "FitiSync - Import Test 004",
+  "description": "Experimental HYROX Training category 222; mixed targets from Test 003",
+  "trainingIntervals": {
+    "type": "PARENT",
+    "children": [
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "0",
+          "intervalUnit": "1",
+          "intervalUnitValue": "120",
+          "alertRule": "0",
+          "alertRuleDetail": "0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_warmup",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionName": "",
+          "selfWeightType": 0,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "CIRCLE",
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "0",
+              "intervalUnitValue": "200",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_Km",
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": []
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Bent-over Barbell Row",
+              "selfWeightType": 0,
+              "mainPositions": [
+                19,
+                20
+              ],
+              "subPositions": [
+                10,
+                11
+              ],
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "8",
+              "intervalTypeI18nKey": "gapType_training",
+              "strengthWeight": "0-1",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "actionType": 18
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Arm Swing Plank",
+              "selfWeightType": 1,
+              "mainPositions": [
+                1,
+                2
+              ],
+              "subPositions": [
+                1,
+                2
+              ],
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "10",
+              "intervalTypeI18nKey": "gapType_training",
+              "strengthWeight": "0-5",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "actionType": 1185
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalType": "3",
+              "intervalUnit": "1",
+              "intervalUnitValue": "30",
+              "intervalTypeI18nKey": "gapType_recover"
+            }
+          }
+        ],
+        "circleTimes": 2
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "alertRule": "0",
+          "alertRuleDetail": "0",
+          "lengthUnit": 0,
+          "lengthUnitI18nKey": "gap_metric",
+          "actionName": "",
+          "selfWeightType": 0,
+          "mainPositions": [],
+          "subPositions": [],
+          "intervalType": "4",
+          "intervalUnit": "1",
+          "intervalUnitValue": "120",
+          "intervalTypeI18nKey": "gapType_relax"
+        }
+      }
+    ],
+    "templateType": "0"
+  },
+  "modalities": [],
+  "appName": "com.xiaomi.hm.health",
+  "createdAt": 1796323530669,
+  "updatedAt": 1796323530669,
+  "status": "AVAILABLE",
+  "trainingTypeId": 222,
+  "trainingTypeName": "HYROX Training"
+}
