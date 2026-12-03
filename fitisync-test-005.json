@@ -1,0 +1,64 @@
+{
+  "dataVersion": 0,
+  "title": "FitiSync - Import Test 005",
+  "description": "Native HYROX schema import test",
+  "appName": "com.xiaomi.hm.health",
+  "createdAt": 1796319948008,
+  "updatedAt": 1796319948008,
+  "status": "AVAILABLE",
+  "trainingTypeId": 32,
+  "trainingTypeName": "HYROX训练",
+  "totalTime": 180,
+  "target": [],
+  "difficulty": [],
+  "sourceType": 0,
+  "creationSource": 0,
+  "blockWorkout": {
+    "templateType": "2",
+    "blocks": [
+      {
+        "subTrainingTypeId": 5,
+        "repeat": 1,
+        "timecap": 180,
+        "rounds": 2,
+        "exercises": [
+          {
+            "actionName": "Running",
+            "actionType": 10222,
+            "durationType": 2,
+            "durationValue": 200.0,
+            "unit": 0,
+            "exerciseRest": 0,
+            "equipment": "",
+            "equipmentId": -1
+          },
+          {
+            "actionName": "Wall Balls",
+            "actionType": 10010,
+            "durationType": 1,
+            "durationValue": 8.0,
+            "unit": 0,
+            "exerciseRest": 0,
+            "equipment": "Medicine Ball",
+            "equipmentId": 12
+          },
+          {
+            "actionName": "Burpees",
+            "actionType": 10014,
+            "durationType": 1,
+            "durationValue": 5.0,
+            "unit": 0,
+            "exerciseRest": 0,
+            "equipment": "",
+            "equipmentId": -1
+          }
+        ]
+      }
+    ],
+    "hyroxType": 0
+  },
+  "modalities": [],
+  "username": "FitiSync",
+  "avatar": "",
+  "shareUrl": "https://img-cdn.zepp.com/20230911/outdoor.png"
+}
